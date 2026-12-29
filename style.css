@@ -1,0 +1,124 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f5ff;
+}
+
+/* Navigation */
+nav {
+    background-color: #5426a8;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* Home */
+.home {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #8e54e9, #4776e6);
+    color: white;
+}
+
+.home h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.home p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background-color: white;
+    color: #5426a8;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Events */
+#events {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.events {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    padding: 30px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+.card h2 {
+    color: #5426a8;
+    margin-bottom: 15px;
+}
+
+.card p {
+    margin: 10px;
+}
+
+button {
+    background-color: #7542d1;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* About and Contact */
+#about, #contact {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+#about p, #contact p {
+    margin-top: 15px;
+}
+
+/* Footer */
+footer {
+    background-color: #5426a8;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .home h1 {
+        font-size: 30px;
+    }
+}
